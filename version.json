@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "notes": "Offline reservations and floor plan",
-  "apkUrl": "https://github.com/eliasuddinx/spiceiam-updates/releases/download/v1.0/SpiceIAm.apk"
+  "versionCode": 2,
+  "versionName": "1.1",
+  "notes": "Tablet controls, staff and manager PINs, full screen floor editing and a new launch animation.",
+  "apkUrl": "https://github.com/eliasuddinx/spiceiam-updates/releases/download/v1.1/SpiceIAm.apk"
 }
